@@ -1,3 +1,4 @@
 # My-First-repo
-first try
+This is My First Repository.
+<br>
 Author- Devashish Sanap
